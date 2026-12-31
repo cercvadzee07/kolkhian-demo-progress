@@ -1,0 +1,19 @@
+name: Discord update
+on:
+  push:
+    branches: [main]
+    paths: [data.js]
+  workflow_dispatch: # "Run workflow" posts the whole log once, as a test
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: node tools/discord.mjs
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          BEFORE: ${{ github.event.before }}

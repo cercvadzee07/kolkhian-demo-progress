@@ -1,0 +1,85 @@
+// Everything that changes on the page. Public: no private information, no real names.
+const DATA = {
+updated: "December 31, 2026",
+// Work that is not a step of a part, shown under "Working on now"
+now: [],
+/* Newest first. media: a .jpg, .png or .gif in media/, no videos. check: questions for the owners, or [].
+   Never change an id: browsers remember what was checked. */
+news: [
+{id:"new-start",part:1,date:"December 31, 2026",title:"A new start for the demo",media:"media/g1-green-summer-day.jpg",alt:"A real photo of a green valley with stone towers and snowy peaks above, and an Unreal picture of a green valley with a river below",
+text:'The demo now starts in a village under high mountains. The look is stylized realism: smooth simple shapes with realistic light, fog and water, on a green summer day. Top: a real photo of Ushguli in Svaneti. Bottom: only a reference from Unreal, not our game. Photo: Arian Zwegers, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped, from Wikimedia Commons. Unreal scene: "Ultimate Realistic Nature Pack" by Lixun Dai, from Fab.',check:[]},
+{id:"kept-movement",part:3,date:"December 31, 2026",title:"We keep the movement",media:"media/movement-18.jpg",alt:"The test character moving in a gray test level",
+text:"Walking, running, sprinting, crouching, jumping, climbing and wall jumps come with us from the earlier work. The picture shows a test level and a test body.",
+check:["Which speeds feel best for the run and the sprint?","Does the stop after a sprint look natural?","Do the crouch and the wall jumps feel right?"]},
+{id:"kept-fight",part:3,date:"December 31, 2026",title:"We keep the khanjali fight",media:"media/fight-6.jpg",alt:"The khanjali fight against a plain test enemy",
+text:"Quick hits, a strong hit, block, kick and dodge, against one plain test enemy.",
+check:["Do the hits look right?","Do the dodge and the steps near the enemy feel good?"]},
+{id:"kept-khanjali",part:3,date:"December 31, 2026",title:"The khanjali 3D model",media:"media/khanjali.jpg",alt:"Pictures of the khanjali and its sheath from several sides",
+text:"The dagger and its sheath, made by us. The test set shows if it also fits the new look.",check:[]},
+],
+/* state of a step: "done", "doing", "you" (the owners' turn) or "" (not started).
+   A step: [name, state, note, id of a news card] */
+parts: [
+{name:"Workspace",icon:"start",goal:"The earlier movement and fight run from the new project, and the updates work.",more:[["What we do","We prepare the project, the notes, the plan and this page."],["Why it is first","Everything after it goes faster, and no earlier work is lost."]],steps:[
+["New project branch with the newest movement and fight","done"],
+["Decisions and rules are written down","done"],
+["Plan for the test set","done"],
+["Updates arrive in our Discord",""],
+["The game opens from the new project on the main PC",""],
+]},
+{name:"Test set",icon:"tree",goal:"A tower, a rock, a tree and grass look like one game and run at 60 FPS.",more:[["What we do","Four small things that show the look of the whole game, before we build any map."],["What can be hard","Smooth simple shapes that still look real, and 60 FPS without upscaling."]],steps:[
+["Choose the picture style",""],
+["A Svan tower",""],
+["A rock",""],
+["A tree",""],
+["Grass",""],
+["Summer light and fog",""],
+["60 FPS on an RTX 4060",""],
+]},
+{name:"Movement and first fight",icon:"dagger",goal:"Both feel good to us.",more:[["How it should feel","Movement is grounded, but quick to start, stop and turn. The khanjali has quick slashes."],["What is ready","Most of it was made earlier. Now we play it and say what feels wrong."]],steps:[
+["Jumps","done"],
+["Stairs","done"],
+["Climbing and going over low walls","done"],
+["Walk, run, sprint and stops","you","Waits for a play test","kept-movement"],
+["Crouch and wall jumps","you","Waits for a play test","kept-movement"],
+["Fighting with the khanjali","you","Waits for a play test","kept-fight"],
+["A fight with one test enemy is fun for 5 minutes",""],
+]},
+{name:"The whole land, roughly",icon:"mountain",goal:"You can walk over the rough 5 x 5 km map.",more:[["What we do","We shape mountains, valleys and rivers by hand, first without detail."],["Why like this","The village then stands in a real place, and the far mountains are already there."]],steps:[
+["A simple drawing of the map",""],
+["Mountains, valleys and rivers",""],
+["You can walk from one side to the other",""],
+]},
+{name:"The village",icon:"tower",goal:"About 1 x 1 km around the village looks final.",more:[["What we do","We build our own village with Svan towers, houses, paths and fields."],["What can be hard","Many buildings and plants at 60 FPS."]],steps:[
+["Towers and houses",""],
+["Paths, fields and fences",""],
+["Forest and rocks around it",""],
+["It runs well on an RTX 4060",""],
+]},
+{name:"Day, night and weather",icon:"sun",goal:"They change while you play, and it still runs well.",more:[["How it should feel","A green summer day first. Then evening, night, fog and rain."]],steps:[
+["Day and night",""],
+["Fog and rain",""],
+]},
+{name:"Story and waking up",icon:"beast",goal:"The demo story can be played, and somebody finds you when you die.",more:[["What is decided","When you die, somebody finds you and brings you to their house."]],first:"the story of the demo",steps:[
+["The story of the demo",""],
+["Somebody finds you and you wake up in a house",""],
+["You can play the story from start to end",""],
+]},
+{name:"More fighting",icon:"axe",goal:"The enemies of the demo can be fought and beaten.",more:[["What we do","The first real enemies, and then more weapons after the khanjali."]],first:"which enemies, and how many",steps:[
+["The real player",""],
+["The first real enemy",""],
+["The other enemies of the demo",""],
+]},
+{name:"Finish",icon:"borj",goal:"A friend plays from the menu to the end without help.",more:[["What we do","Menu, sounds, credits and fixing what is broken."]],steps:[
+["Menu, saving and sounds",""],
+["The game works from the menu to the end",""],
+["A friend plays it without help",""],
+]},
+],
+/* What we finished, newest first: [date, text, picture (optional)]. Each new line is also posted in Discord. */
+log: [
+["December 31, 2026","The test set is planned: a Svan tower, a rock, a tree and some grass."],
+["December 31, 2026","The new project branch is ready, with all the earlier movement and fight work.","media/movement-18.jpg"],
+],
+};
+if (typeof module !== "undefined") module.exports = DATA;
