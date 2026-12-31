@@ -28,7 +28,7 @@ parts: [
 ["The game opens from the new project on the main PC",""],
 ]},
 {name:"Test set",icon:"tree",goal:"A tower, a rock, a tree and grass look like one game and run at 60 FPS.",more:[["What we do","Four small things that show the look of the whole game, before we build any map."],["What can be hard","Smooth simple shapes that still look real, and 60 FPS without upscaling."]],steps:[
-["Choose the picture style",""],
+["Test picture of the chosen style",""],
 ["A Svan tower",""],
 ["A rock",""],
 ["A tree",""],
