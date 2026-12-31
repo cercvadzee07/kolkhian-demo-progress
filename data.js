@@ -6,6 +6,8 @@ now: [],
 /* Newest first. media: a .jpg, .png or .gif in media/, no videos. check: questions for the owners, or [].
    Never change an id: browsers remember what was checked. */
 news: [
+{id:"village-1",part:5,date:"December 31, 2026",title:"First version of the village",media:"media/village-above-1.jpg",alt:"A mountain village from above, with stone houses, five tall stone towers, paths, stone walls and haystacks on a green slope",
+text:'Houses, towers, paths, walls and fences, all made by us. This is a picture from Blender, not the game yet, and it can still change. <a href="media/village-street-1.jpg">See it from the street</a>. The hero\'s body model was made with <a href="https://www.meshy.ai">Meshy</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',check:[]},
 {id:"natsiliani-1",part:2,date:"December 31, 2026",title:"First look at the Nat'siliani",media:"media/natsiliani-1.jpg",alt:"Our hero in a dark red coat and grey hat, seen from behind, looks over a green meadow to a tall stone tower with mountains behind",
 text:'Our hero in the village, next to a Svan tower. This is a test picture made in Blender, not the game yet, and his look is not final. Body model made with <a href="https://www.meshy.ai">Meshy</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed by us.',check:["Do you like the look of the hero?","Do the new trees look right?"]},
 {id:"new-start",part:1,date:"December 31, 2026",title:"A new start for the demo",media:"media/g1-green-summer-day.jpg",alt:"A real photo of a green valley with stone towers and snowy peaks above, and an Unreal picture of a green valley with a river below",
@@ -53,8 +55,8 @@ parts: [
 ["You can walk from one side to the other",""],
 ]},
 {name:"The village",icon:"tower",goal:"About 1 x 1 km around the village looks final.",more:[["What we do","We build our own village with Svan towers, houses, paths and fields."],["What can be hard","Many buildings and plants at 60 FPS."]],steps:[
-["Towers and houses",""],
-["Paths, fields and fences",""],
+["Towers and houses","doing","First version, not in Unreal yet","village-1"],
+["Paths, fields and fences","doing","First version, not in Unreal yet","village-1"],
 ["Forest and rocks around it",""],
 ["It runs well on an RTX 4060",""],
 ]},
@@ -78,8 +80,9 @@ parts: [
 ["A friend plays it without help",""],
 ]},
 ],
-/* What we finished, newest first: [date, text, picture (optional)]. Each new line is also posted in Discord. */
+/* What we finished, newest first: [date, text, pictures (optional, up to 4)]. Each new line is also posted in Discord. */
 log: [
+["December 31, 2026","First version of our village: houses, towers, paths, walls and fences. These are test pictures from Blender, not the game yet.","media/village-street-1.jpg","media/village-above-1.jpg"],
 ["December 31, 2026","First look at our hero, the Nat'siliani, next to a Svan tower. It is a test picture, not the game yet.","media/natsiliani-1.jpg"],
 ["December 31, 2026","This page is online, and its updates arrive in our Discord."],
 ["December 31, 2026","The test set is planned: a Svan tower, a rock, a tree and some grass."],
