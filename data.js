@@ -24,7 +24,7 @@ parts: [
 ["New project branch with the newest movement and fight","done"],
 ["Decisions and rules are written down","done"],
 ["Plan for the test set","done"],
-["Updates arrive in our Discord",""],
+["Updates arrive in our Discord","done"],
 ["The game opens from the new project on the main PC",""],
 ]},
 {name:"Test set",icon:"tree",goal:"A tower, a rock, a tree and grass look like one game and run at 60 FPS.",more:[["What we do","Four small things that show the look of the whole game, before we build any map."],["What can be hard","Smooth simple shapes that still look real, and 60 FPS without upscaling."]],steps:[
@@ -78,6 +78,7 @@ parts: [
 ],
 /* What we finished, newest first: [date, text, picture (optional)]. Each new line is also posted in Discord. */
 log: [
+["December 31, 2026","This page is online, and its updates arrive in our Discord."],
 ["December 31, 2026","The test set is planned: a Svan tower, a rock, a tree and some grass."],
 ["December 31, 2026","The new project branch is ready, with all the earlier movement and fight work.","media/movement-18.jpg"],
 ],
