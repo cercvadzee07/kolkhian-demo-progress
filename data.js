@@ -6,6 +6,8 @@ now: [],
 /* Newest first. media: a .jpg, .png or .gif in media/, no videos. check: questions for the owners, or [].
    Never change an id: browsers remember what was checked. */
 news: [
+{id:"natsiliani-1",part:2,date:"December 31, 2026",title:"First look at the Nat'siliani",media:"media/natsiliani-1.jpg",alt:"Our hero in a dark red coat and grey hat, seen from behind, looks over a green meadow to a tall stone tower with mountains behind",
+text:'Our hero in the village, next to a Svan tower. This is a test picture made in Blender, not the game yet, and his look is not final. Body model made with <a href="https://www.meshy.ai">Meshy</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed by us.',check:["Do you like the look of the hero?","Do the new trees look right?"]},
 {id:"new-start",part:1,date:"December 31, 2026",title:"A new start for the demo",media:"media/g1-green-summer-day.jpg",alt:"A real photo of a green valley with stone towers and snowy peaks above, and an Unreal picture of a green valley with a river below",
 text:'The demo now starts in a village under high mountains. The look is stylized realism: smooth simple shapes with realistic light, fog and water, on a green summer day. Top: a real photo of Ushguli in Svaneti. Bottom: only a reference from Unreal, not our game. Photo: Arian Zwegers, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, cropped, from Wikimedia Commons. Unreal scene: "Ultimate Realistic Nature Pack" by Lixun Dai, from Fab.',check:[]},
 {id:"kept-movement",part:3,date:"December 31, 2026",title:"We keep the movement",media:"media/movement-18.jpg",alt:"The test character moving in a gray test level",
@@ -28,11 +30,11 @@ parts: [
 ["The game opens from the new project on the main PC",""],
 ]},
 {name:"Test set",icon:"tree",goal:"A tower, a rock, a tree and grass look like one game and run at 60 FPS.",more:[["What we do","Four small things that show the look of the whole game, before we build any map."],["What can be hard","Smooth simple shapes that still look real, and 60 FPS without upscaling."]],steps:[
-["Test picture of the chosen style",""],
-["A Svan tower",""],
-["A rock",""],
-["A tree",""],
-["Grass",""],
+["Test picture of the chosen style","done","","natsiliani-1"],
+["A Svan tower","doing","Model made, waits for a test in Unreal"],
+["A rock","doing","Model made, waits for a test in Unreal"],
+["A tree","doing","Model made, waits for a test in Unreal"],
+["Grass","doing","Model made, waits for a test in Unreal"],
 ["Summer light and fog",""],
 ["60 FPS on an RTX 4060",""],
 ]},
@@ -66,7 +68,7 @@ parts: [
 ["You can play the story from start to end",""],
 ]},
 {name:"More fighting",icon:"axe",goal:"The enemies of the demo can be fought and beaten.",more:[["What we do","The first real enemies, and then more weapons after the khanjali."]],first:"which enemies, and how many",steps:[
-["The real player",""],
+["The real player","doing","First version, waits for a test in Unreal","natsiliani-1"],
 ["The first real enemy",""],
 ["The other enemies of the demo",""],
 ]},
@@ -78,6 +80,7 @@ parts: [
 ],
 /* What we finished, newest first: [date, text, picture (optional)]. Each new line is also posted in Discord. */
 log: [
+["December 31, 2026","First look at our hero, the Nat'siliani, next to a Svan tower. It is a test picture, not the game yet.","media/natsiliani-1.jpg"],
 ["December 31, 2026","This page is online, and its updates arrive in our Discord."],
 ["December 31, 2026","The test set is planned: a Svan tower, a rock, a tree and some grass."],
 ["December 31, 2026","The new project branch is ready, with all the earlier movement and fight work.","media/movement-18.jpg"],
