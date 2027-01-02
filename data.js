@@ -1,11 +1,13 @@
 // Everything that changes on the page. Public: no private information, no real names.
 const DATA = {
-updated: "December 31, 2026",
+updated: "January 2, 2027",
 // Work that is not a step of a part, shown under "Working on now"
 now: [],
 /* Newest first. media: a .jpg, .png or .gif in media/, no videos. check: questions for the owners, or [].
    Never change an id: browsers remember what was checked. */
 news: [
+{id:"unreal-map-1",part:5,date:"January 2, 2027",title:"The map now runs in Unreal",media:"media/unreal-village-1.jpg",alt:"Our hero in a dark red coat runs up a path through a village with stone houses and tall stone towers, in Unreal",
+text:'The village, the mill and the river are now in Unreal, and we can play there as the Nat\'siliani. Stone, paths, wood, trees and grass are new. This picture and <a href="media/unreal-sprint-1.jpg">the sprint</a> are from the running game. <a href="media/unreal-mill-1.jpg">The mill</a> and <a href="media/unreal-river-1.jpg">the river bridge</a> are the same map, seen in the Unreal editor. His look is an early version. The hero\'s body model was made with <a href="https://www.meshy.ai">Meshy</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed by us.',check:[]},
 {id:"screens-1",part:9,date:"December 31, 2026",title:"First idea for the game screens",media:"media/main-menu-1.jpg",alt:"The main menu as a dark blue embroidered Georgian cloth with the title ნაწილიანი, over a green valley with our hero and a stone tower",
 text:'Every screen looks like embroidered Georgian cloth. When the hero is hurt, stitches come out of the <a href="media/health-bar-1.gif">health band</a>, and healing sews them back. See also <a href="media/inventory-1.jpg">the inventory</a>. These are only pictures, not working screens, and the items and numbers are examples. The hero\'s body model was made with <a href="https://www.meshy.ai">Meshy</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed by us.',check:["Do you like the cloth style?"]},
 {id:"open-land-1",part:5,date:"December 31, 2026",title:"The village, the mill and the river on one open land",media:"media/land-above-2.jpg",alt:"The land from above: a village with stone towers, a forest path, an old mill at a stream, and a wooden bridge over a river",
@@ -59,9 +61,9 @@ parts: [
 ["You can walk from one side to the other",""],
 ]},
 {name:"The village",icon:"tower",goal:"About 1 x 1 km around the village looks final.",more:[["What we do","We build our own village with Svan towers, houses, paths and fields."],["What can be hard","Many buildings and plants at 60 FPS."]],steps:[
-["Towers and houses","doing","First version, not in Unreal yet","village-1"],
-["Paths, fields and fences","doing","First version, not in Unreal yet","village-1"],
-["Forest and rocks around it",""],
+["Towers and houses","doing","First version is in Unreal","unreal-map-1"],
+["Paths, fields and fences","doing","First version is in Unreal","unreal-map-1"],
+["Forest and rocks around it","doing","First version is in Unreal","unreal-map-1"],
 ["It runs well on an RTX 4060",""],
 ]},
 {name:"Day, night and weather",icon:"sun",goal:"They change while you play, and it still runs well.",more:[["How it should feel","A green summer day first. Then evening, night, fog and rain."]],steps:[
@@ -74,7 +76,7 @@ parts: [
 ["You can play the story from start to end",""],
 ]},
 {name:"More fighting",icon:"axe",goal:"The enemies of the demo can be fought and beaten.",more:[["What we do","The first real enemies, and then more weapons after the khanjali."]],first:"which enemies, and how many",steps:[
-["The real player","doing","First version, waits for a test in Unreal","natsiliani-1"],
+["The real player","doing","First version runs in Unreal","unreal-map-1"],
 ["The first real enemy",""],
 ["The other enemies of the demo",""],
 ]},
@@ -86,6 +88,7 @@ parts: [
 ],
 /* What we finished, newest first: [date, text, pictures (optional, up to 4)]. Each new line is also posted in Discord. */
 log: [
+["January 2, 2027","The map now runs in Unreal, and we can play there as the Nat'siliani. Stone, paths, wood, trees and grass are new. The first two pictures are from the running game, the other two are from the Unreal editor. His look is an early version. His body model was made with Meshy (CC BY 4.0), changed by us.","media/unreal-village-1.jpg","media/unreal-sprint-1.jpg","media/unreal-mill-1.jpg","media/unreal-river-1.jpg"],
 ["December 31, 2026","A first idea for the game screens: main menu, health and inventory, all like embroidered Georgian cloth. These are only pictures, not working screens yet, and the items and numbers are examples. The hero's body model was made with Meshy (CC BY 4.0).","media/main-menu-1.jpg","media/health-bar-1.gif","media/inventory-1.jpg"],
 ["December 31, 2026","The village now has a real road that comes up from the valley. In the last picture it started from nowhere. These are test pictures from Blender, not the game yet.","media/village-road-1.jpg","media/land-above-2.jpg"],
 ["December 31, 2026","The village, an old water mill and a river with a wooden bridge now stand on one open land. These are test pictures from Blender, not the game yet.","media/land-above-1.jpg","media/forest-path-1.jpg","media/mill-1.jpg","media/river-bridge-1.jpg"],
